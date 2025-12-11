@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System - Course Enrollment (Blank)</title>
+    <link rel="stylesheet" href="css/course.css">
+    <link rel="icon" href="img/logo.jpg">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>STUDENT MANAGEMENT SYSTEM</h1>
+        </div>
+        <div class="nav-tabs">
+            <button onclick="window.location.href='student.html'">Student</button>
+            <button class="active">Course</button>
+            <button onclick="window.location.href='score.html'">Score</button>
+            <button onclick="window.location.href='marksheet.html'">Marks Sheet</button>
+        </div>
+        <div class="main-content">
+            <div class="left-panel">
+                <div class="form-group" style="border-bottom: 1px dashed #add8e6; padding-bottom: 10px; margin-bottom: 10px;">
+                    <label>Student's ID</label>
+                    <input type="text" value="" placeholder="Enter Student ID">
+                    <button class="search-button" style="margin-left: 10px;">Search</button>
+                </div>
+
+                <div class="form-group">
+                    <label>ID</label>
+                    <input type="text" value="" disabled placeholder="Auto Generated">
+                </div>
+                <div class="form-group">
+                    <label>Student's ID</label>
+                    <input type="text" value="" disabled placeholder="Populated after search">
+                </div>
+                <div class="form-group">
+                    <label>Semester</label>
+                    <select><option selected disabled>-- Select Semester --</option><option>1</option><option>2</option><option>3</option></select>
+                </div>
+                <div class="form-group">
+                    <label>Course 1</label>
+                    <select><option selected disabled>-- Select Course --</option><option>C Programming</option><option>Java OOP</option></select>
+                </div>
+                <div class="form-group">
+                    <label>Course 2</label>
+                    <select><option selected disabled>-- Select Course --</option><option>Database</option><option>Algorithms</option></select>
+                </div>
+                <div class="form-group">
+                    <label>Course 3</label>
+                    <select><option selected disabled>-- Select Course --</option><option>Network</option><option>Cloud Computing</option></select>
+                </div>
+                <div class="form-group">
+                    <label>Course 4</label>
+                    <select><option selected disabled>-- Select Course --</option><option>Web Development</option><option>Software Testing</option></select>
+                </div>
+                <div class="form-group">
+                    <label>Course 5</label>
+                    <select><option selected disabled>-- Select Course --</option><option>Data Science</option><option>AI Principles</option></select>
+                </div>
+            </div>
+            <div class="right-panel">
+                <div class="search-area">
+                    <div style="font-weight: bold; color: #333;">Search Enrollment</div>
+                    <input type="text" class="search-input" placeholder="Search by Student ID, Semester">
+                    <button class="search-button">Search</button>
+                    <button class="refresh-button">Refresh</button>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Student ID</th>
+                            <th>Semester</th>
+                            <th>Course 1</th>
+                            <th>Course 2</th>
+                            <th>Course 3</th>
+                            <th>Course 4</th>
+                            <th>Course 5</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>101</td><td>1</td><td>C Programming</td><td>Database</td><td>Network</td><td>Web Dev.</td><td>Data Science</td></tr>
+                        <tr><td>2</td><td>101</td><td>2</td><td>Java OOP</td><td>Algorithms</td><td>Cloud Comp.</td><td>Software Test.</td><td>AI Principles</td></tr>
+                        <tr><td>3</td><td>102</td><td>1</td><td>C Programming</td><td>Database</td><td>Network</td><td>Web Dev.</td><td>Data Science</td></tr>
+                    </tbody>
+                </table>
+                <div class="action-buttons">
+                    <button class="action-button save">Save</button>
+                    <button class="action-button print">Print</button>
+                    <button class="action-button clear">Clear</button>
+                    <button class="action-button logout">Logout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

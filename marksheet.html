@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System - Marks Sheet (Cleaned)</title>
+    <link rel="stylesheet" href="css/marksheet.css">
+    <link rel="icon" href="img/logo.jpg">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>STUDENT MANAGEMENT SYSTEM</h1>
+        </div>
+        <div class="nav-tabs">
+            <button onclick="window.location.href='student.html'">Student</button>
+            <button onclick="window.location.href='course.html'">Course</button>
+            <button onclick="window.location.href='score.html'">Score</button>
+            <button class="active">Marks Sheet</button>
+        </div>
+        <div class="main-content">
+            <div class="left-panel">
+                <div class="search-group">
+                    <div class="form-group">
+                        <label>Student's ID</label>
+                        <input type="text" value="" placeholder="Enter Student ID">
+                        <button class="search-button">Search</button>
+                    </div>
+                </div>
+
+                <div class="cgpa-display">
+                    CGPA: 0.00
+                </div>
+            </div>
+            <div class="right-panel">
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Student ID</th>
+                                <th>Semester</th>
+                                <th>Course1</th>
+                                <th>Score1</th>
+                                <th>Course2</th>
+                                <th>Score2</th>
+                                <th>Course3</th>
+                                <th>Score3</th>
+                                <th>Course4</th>
+                                <th>Score4</th>
+                                <th>Course5</th>
+                                <th>Score5</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>101</td><td>1</td><td>C++ Programming</td><td>4.0</td><td>Database Mgmt</td><td>3.5</td><td>Networking</td><td>3.8</td><td>Web Dev Basics</td><td>3.2</td><td>Cloud Comp.</td><td>3.9</td></tr>
+                            <tr><td>2</td><td>101</td><td>2</td><td>Advanced Java</td><td>3.0</td><td>Algorithm Design</td><td>4.0</td><td>Operating Sys.</td><td>3.55</td><td>Software Eng.</td><td>2.98</td><td>Machine L.</td><td>3.1</td></tr>
+                            <tr><td>3</td><td>102</td><td>1</td><td>C++ Programming</td><td>3.5</td><td>Database Mgmt</td><td>3.8</td><td>Networking</td><td>3.1</td><td>Web Dev Basics</td><td>3.2</td><td>Cloud Comp.</td><td>3.5</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="action-buttons">
+                    <button class="action-button print">Print</button>
+                    <button class="action-button clear">Clear</button>
+                    <button class="action-button logout">Logout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System - Score Entry (Blank)</title>
+    <link rel="stylesheet" href="css/score.css">
+    <link rel="icon" href="img/logo.jpg">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>STUDENT MANAGEMENT SYSTEM</h1>
+        </div>
+        <div class="nav-tabs">
+            <button onclick="window.location.href='student.html'">Student</button>
+            <button onclick="window.location.href='course.html'">Course</button>
+            <button class="active">Score</button>
+            <button onclick="window.location.href='marksheet.html'">Marks Sheet</button>
+        </div>
+        <div class="main-content">
+            <div class="left-panel">
+                
+                <div class="search-id-group">
+                    <div class="form-group">
+                        <label>Student's ID</label>
+                        <input type="text" value="" placeholder="Enter Student ID">
+                    </div>
+                    <div class="form-group">
+                        <label>Semester</label>
+                        <input type="text" value="" placeholder="Enter Semester No.">
+                        <button class="search-button">Search</button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>ID</label>
+                    <input type="text" value="" disabled placeholder="Auto Generated">
+                </div>
+                <div class="form-group">
+                    <label>Student's ID</label>
+                    <input type="text" value="" disabled placeholder="Populated after search">
+                </div>
+                <div class="form-group">
+                    <label>Semester</label>
+                    <input type="text" value="" disabled placeholder="Populated after search">
+                </div>
+                
+                <hr>
+
+                <div class="form-group">
+                    <label>Course 1: (Name)</label>
+                    <input type="text" value="0.0">
+                </div>
+                <div class="form-group">
+                    <label>Course 2: (Name)</label>
+                    <input type="text" value="0.0">
+                </div>
+                <div class="form-group">
+                    <label>Course 3: (Name)</label>
+                    <input type="text" value="0.0">
+                </div>
+                <div class="form-group">
+                    <label>Course 4: (Name)</label>
+                    <input type="text" value="0.0">
+                </div>
+                <div class="form-group">
+                    <label>Course 5: (Name)</label>
+                    <input type="text" value="0.0">
+                </div>
+            </div>
+            <div class="right-panel">
+                <div class="search-area">
+                    <div style="font-weight: bold; color: #2d3250;">Search Score</div>
+                    <input type="text" class="search-input" placeholder="Search by Student ID, Score ID">
+                    <button class="search-button">Search</button>
+                    <button class="refresh-button">Refresh</button>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Student ID</th>
+                            <th>Semester</th>
+                            <th>Course 1</th>
+                            <th>Score 1</th>
+                            <th>Course 2</th>
+                            <th>Score 2</th>
+                            <th>Course 3</th>
+                            <th>Score 3</th>
+                            <th>Course 4</th>
+                            <th>Score 4</th>
+                            <th>Course 5</th>
+                            <th>Score 5</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>101</td><td>1</td><td>C Prog...</td><td>3.5</td><td>Database</td><td>3.8</td><td>Network</td><td>3.2</td><td>Web Dev.</td><td>4.0</td><td>Data Sci...</td><td>3.9</td></tr>
+                        <tr><td>2</td><td>102</td><td>1</td><td>C Prog...</td><td>3.0</td><td>Database</td><td>3.5</td><td>Network</td><td>3.1</td><td>Web Dev.</td><td>3.2</td><td>Data Sci...</td><td>3.5</td></tr>
+                    </tbody>
+                </table>
+                <div class="action-buttons">
+                    <button class="action-button save">Save</button>
+                    <button class="action-button update">Update</button>
+                    <button class="action-button print">Print</button>
+                    <button class="action-button clear">Clear</button>
+                    <button class="action-button logout">Logout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System - Home</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="icon" href="img/logo.jpg">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-section">
+                <img src="img/logo.jpg" alt="Logo" class="logo">
+                <h1>STUDENT MANAGEMENT SYSTEM</h1>
+            </div>
+        </div>
+        
+        <div class="hero-section">
+            <div class="hero-content">
+                <h2>Welcome to Student Management System</h2>
+                <p>A comprehensive platform for managing student information, course enrollments, scores, and academic records efficiently.</p>
+                <div class="cta-buttons">
+                    <button class="btn-primary" onclick="window.location.href='login.html'">Login</button>
+                    <button class="btn-secondary" onclick="scrollToFeatures()">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="img/hero-illustration.png" alt="Student Management" onerror="this.style.display='none'">
+            </div>
+        </div>
+
+        <div class="features-section" id="features">
+            <h2>Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🎓</div>
+                    <h3>Student Management</h3>
+                    <p>Manage student information including personal details, contact information, and profiles.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Course Enrollment</h3>
+                    <p>Handle course registrations and track student enrollments across multiple semesters.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Score Management</h3>
+                    <p>Record and manage student scores for all courses with easy search and update capabilities.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📄</div>
+                    <h3>Marks Sheet</h3>
+                    <p>Generate comprehensive marks sheets with CGPA calculations and printable reports.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <h2>About the System</h2>
+            <p>Our Student Management System is designed to streamline academic administration processes. It provides a user-friendly interface for managing all aspects of student academic life, from enrollment to graduation. The system ensures data accuracy, easy access to information, and efficient record-keeping.</p>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2024 Student Management System. All rights reserved.</p>
+            <p>Developed for academic purposes</p>
+        </div>
+    </div>
+
+    <script>
+        function scrollToFeatures() {
+            document.getElementById('features').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System - Student Info (Blank)</title>
+    <link rel="stylesheet" href="css/student.css">
+    <link rel="icon" href="img/logo.jpg">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>STUDENT MANAGEMENT SYSTEM</h1>
+        </div>
+        <div class="nav-tabs">
+            <button class="active">Student</button>
+            <button onclick="window.location.href='course.html'">Course</button>
+            <button onclick="window.location.href='score.html'">Score</button>
+            <button onclick="window.location.href='marksheet.html'">Marks Sheet</button>
+        </div>
+        <div class="main-content">
+            <div class="left-panel">
+                <div class="form-group">
+                    <label>Student's ID</label>
+                    <input type="text" value="" placeholder="">
+                </div>
+                <div class="form-group">
+                    <label>Student's Name</label>
+                    <input type="text" value="">
+                </div>
+                <div class="form-group">
+                    <label>Date Of Birth</label>
+                    <input type="date" value="">
+                </div>
+                <div class="form-group">
+                    <label>Gender</label>
+                    <select><option selected disabled>-- Select Gender --</option><option>Male</option><option>Female</option></select>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" value="">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="text" value="">
+                </div>
+                <div class="form-group">
+                    <label>Father's Name</label>
+                    <input type="text" value="">
+                </div>
+                <div class="form-group">
+                    <label>Mother's Name</label>
+                    <input type="text" value="">
+                </div>
+                <div class="form-group">
+                    <label>Address Line 1</label>
+                    <input type="text" value="">
+                </div>
+                <div class="form-group">
+                    <label>Address Line 2</label>
+                    <input type="text" value="">
+                </div>
+                <div class="form-group" style="align-items: flex-start;">
+                    <label>Image</label>
+                    <div style="flex: 1;">
+                        <input type="text" placeholder="Path to image file">
+                        <button class="action-button print" style="margin-top: 5px;">Browse</button>
+                    </div>
+                </div>
+            </div>
+            <div class="right-panel">
+                <div class="search-area">
+                    <div style="font-weight: bold; color: #333;">Search Student</div>
+                    <input type="text" class="search-input" placeholder="Search by ID, Name, etc.">
+                    <button class="search-button">Search</button>
+                    <button class="refresh-button">Refresh</button>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Student Name</th>
+                            <th>Date Of Birth</th>
+                            <th>Email</th>
+                            <th>Phone Num</th>
+                            <th>Father Name</th>
+                            <th>Mother Name</th>
+                            <th>Address Lin...</th>
+                            <th>Image Path</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>101</td><td>Haruhi Fujioka</td><td>2000-01-15</td><td>haru@uni.edu</td><td>1234567890</td><td>Fujioka</td><td>Fujioka</td><td>12 Main St.</td><td><img src="img/haruhi.png" height="100px" width="100px"> </td></tr>
+                        <tr><td>102</td><td>Rin Itoshi</td><td>1999-05-20</td><td>rin@uni.edu</td><td>0987654321</td><td>Itoshi</td><td>Itoshi</td><td>45 Oak Ave.</td><td><img src="img/rin.png" height="100px" width="100px"</td></tr>
+                        <tr><td>103</td><td>Toru Oikawa</td><td>2001-11-30</td><td>toru@uni.edu</td><td>5551234567</td><td>Oikawa</td><td>Oikawa</td><td>78 Elm Rd.</td><td><img src="img/haikyuu.png" height="100px" width="100px"></td></tr>
+                    </tbody>
+                </table>
+                <div class="action-buttons">
+                    <button class="action-button add">Add New</button>
+                    <button class="action-button update">Update</button>
+                    <button class="action-button delete">Delete</button>
+                    <button class="action-button print">Print</button>
+                    <button class="action-button clear">Clear</button>
+                    <button class="action-button logout">Logout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
